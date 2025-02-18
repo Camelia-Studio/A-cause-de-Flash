@@ -19,8 +19,8 @@
     </header>
     
     <main>
-        <button id="generate">Générer une phrase</button>
-        <p id="result"></p>
+        <button id="generate">Générer un bug !</button>
+        <p id="result">Qui peut s'assoir à la même table que Dofus et dire qu'il a des bugs aussi stylés ?</p>
     </main>
     
     <footer>
