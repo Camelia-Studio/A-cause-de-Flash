@@ -50,7 +50,25 @@
       "les échanges entre deux membres d'une même guilde suppriment les objets transférés.",
       "les consommables restaurent moins de points de vie qu’indiqué.",
       "lors des combats JcJ les statistiques des bonus de panoplies ne s'appliquent plus.",
-      "les personnages se figent après un combat et doivent se reconnecter."
+      "les personnages se figent après un combat et doivent se reconnecter.",
+      "les objets de classe ne peuvent être équipés que par la mauvaise classe.",
+      "les sorts de téléportation vous renvoient au début du tutoriel.",
+      "les Dofus équipés changent aléatoirement de couleur.",
+      "les récompenses Almanax donnent uniquement des orties.",
+      "les monstres en combat deviennent invisibles et leurs dégâts sont doublés.",
+      "les ressources récoltées se transforment en œuf de larve doré.",
+      "les membres de guilde sont automatiquement promus chef toutes les heures.",
+      "l'apparence des montures se transforment en Kanigrou après chaque combat.",
+      "les messages privés sont diffusés en message général.",
+      "les parchemins de caractéristiques retirent des points au lieu d'en ajouter.",
+      "les portails de dimension vous envoient au zaap d'Astrub.",
+      "les crafts ratés créent des objets légendaires inutilisables.",
+      "lancer une emote fait crash le client de jeu.",
+      "les challenges en combat donnent des malus au lieu des bonus.",
+      "les familiers parlent comme les objets-vivants.",
+      "les potions de rappel téléportent hors de la carte du jeu.",
+      "les équipements avec un objet-vivant ne donnent plus leurs caractéristiques.",
+      "lancer le sort Traitement runique ouvre autant de fenêtre du client que de runes consommées."
     ]
   }
   
