@@ -29,6 +29,7 @@
             <a href="https://git.crystalyx.net/camelia-studio/A-cause-de-Flash" class="contribute-link" target="_blank" rel="noopener">
                 Venir sur Gitea ajouter des bugs !
             </a>
+            <p>Cet outil est fait à l'initiative des membres de la guilde <a href="https://camelia-studio.org/branches/alt+tab/la-compagnie-de-sufokia/" class="contribute-link" target="_blank" rel="noopener">La Compagnie de Sufokia</a> sur Orukam.</p>
         </div>
     </footer>
     
