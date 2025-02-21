@@ -1,7 +1,7 @@
 const { useState, useEffect } = React;
 
 const BugGenerator = () => {
-    const [currentBug, setCurrentBug] = useState('Qui peut s\'assoir à la même table que Dofus et dire qu\'il a des bugs aussi stylés ?');
+    const [currentBug, setCurrentBug] = useState('Qui peut s\'assoir à la même table que Dofus et dire qu\'il a des bugs qui sont tout aussi stylés ?');
 
     const generateBug = async () => {
         try {
