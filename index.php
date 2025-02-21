@@ -8,6 +8,9 @@
     <meta name="description" content="T'inquiète frère, une fois sur le moteur Unity il n'y aura plus aucun soucis !">
     <link rel="stylesheet" href="assets/styles.css">
     <link rel="icon" type="image/png" href="assets/favicon.png">
+    <!-- React -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
 </head>
 <body>
     <header>
@@ -19,8 +22,7 @@
     </header>
     
     <main>
-        <button id="generate">Générer un bug !</button>
-        <p id="result">Qui peut s'assoir à la même table que Dofus et dire qu'il a des bugs aussi stylés ?</p>
+        <div id="bug-generator-root"></div>
     </main>
     
     <footer>
@@ -33,6 +35,6 @@
         </div>
     </footer>
     
-    <script src="assets/script.js"></script>
+    <script src="assets/bug-generator.js"></script>
 </body>
 </html>
