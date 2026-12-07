@@ -184,14 +184,11 @@ main {
     min-height: 3rem;
 }
 
-.share-button:not(:disabled, [aria-disabled="true"], :hover) {
+.share-button:not(:disabled, :hover) {
     background: var(--camelia-surface);
 }
 
 .hero-actions .camelia-button[aria-disabled="true"] {
-    border-color: var(--camelia-line);
-    background: var(--camelia-subtle);
-    color: var(--camelia-muted);
     cursor: wait;
 }
 

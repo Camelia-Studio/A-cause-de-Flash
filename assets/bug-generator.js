@@ -93,24 +93,19 @@ async function generateBug() {
     result.textContent = hook.includes('fait que') ? `${hook} ${feature}` : `${hook} ${bug}, ${feature}`;
 }
 
-function bindAction(button, busyLabel, action, failureMessage) {
-    const label = button.querySelector('span');
-    const buttonLabel = label.textContent;
-
+function bindAction(button, action, failureMessage) {
     button.addEventListener('click', async () => {
         if (button.getAttribute('aria-disabled') === 'true') return;
 
         generateButton.setAttribute('aria-disabled', 'true');
         shareButton.setAttribute('aria-disabled', 'true');
         errorMessage.textContent = '';
-        label.textContent = busyLabel;
         try {
             await action();
         } catch (error) {
             console.error(failureMessage, error);
             errorMessage.textContent = failureMessage;
         } finally {
-            label.textContent = buttonLabel;
             generateButton.removeAttribute('aria-disabled');
             shareButton.removeAttribute('aria-disabled');
         }
@@ -119,5 +114,5 @@ function bindAction(button, busyLabel, action, failureMessage) {
     button.disabled = false;
 }
 
-bindAction(generateButton, 'Génération…', generateBug, 'Impossible de générer un bug. Réessayez.');
-bindAction(shareButton, 'Préparation…', () => downloadBug(result.textContent), 'Impossible de télécharger l’image. Réessayez.');
+bindAction(generateButton, generateBug, 'Impossible de générer un bug. Réessayez.');
+bindAction(shareButton, () => downloadBug(result.textContent), 'Impossible de télécharger l’image. Réessayez.');
