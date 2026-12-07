@@ -7,6 +7,5 @@
             <a href="infos.php">Infos</a>
             <a href="soutenir.php">Soutenir</a>
             <a href="https://git.crystalyx.net/camelia-studio/A-cause-de-Flash" target="_blank" rel="noopener">Code source</a>
-            <a class="camelia-button camelia-button--secondary" href="https://cila.camelia-studio.org/compagnonne/">La Compagnonne</a>
         </nav>
     </footer>

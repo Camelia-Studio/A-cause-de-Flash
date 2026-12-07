@@ -23,6 +23,10 @@
                 <svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg>
                 <span>Soutenir</span>
             </a>
+            <a class="nav-link" href="https://cila.camelia-studio.org/compagnonne/" aria-label="La Compagnonne" title="La Compagnonne">
+                <img class="nav-avatar" src="assets/compagnonne.webp" alt="" width="22" height="22">
+                <span>La Compagnonne</span>
+            </a>
             <div class="theme-controls" role="group" aria-label="Thème d’affichage" hidden>
                 <button class="theme-toggle" type="button" aria-label="Thème sombre" aria-pressed="false">
                     <span class="theme-icon" aria-hidden="true"></span>
